@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aqua Pak: Hydrate the Healthy Way</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-glow"></div>
+  <div class="loader-logo-wrap">
+    <img src="assets/logo-icon.png" alt="" class="loader-logo-base" />
+    <img src="assets/logo-icon.png" alt="Aqua Pak" class="loader-logo-fill" />
+  </div>
+  <div class="loader-text">AQUA PAK</div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- CURSOR -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">
+      <img src="assets/logo-icon.png" alt="Aqua Pak Logo" class="logo-img" />
+      <span class="logo-text">Aqua Pak</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#source">Source</a>
+      <a href="#story">About</a>
+      <a href="#composition">Composition</a>
+      <a href="#products">Products</a>
+      <a href="#plant">Our Plant</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Order now</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <canvas id="bottleCanvas"></canvas>
+  <div class="hero-bg">
+    <div class="hero-ring ring-1"></div>
+    <div class="hero-ring ring-2"></div>
+    <div class="hero-ring ring-3"></div>
+  </div>
+
+  <div class="hero-inner">
+    <!-- Left: text -->
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="eyebrow-dot"></span> Sourced from deep natural aquifers</p>
+      <h1 class="hero-title">
+        <span class="line">Hydrate</span>
+        <span class="line accent">the healthy way</span>
+      </h1>
+      <p class="hero-sub">
+        Aqua Pak draws from protected underground aquifers and purifies every drop
+        under ultra-hygienic conditions. Perfectly balanced, refreshingly clean,
+        and ready when you are.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">
+          <span>Explore bottles</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#composition" class="btn btn-ghost">View mineral report</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="150" data-suffix="–250">0</span>
+          <span class="stat-label">TDS (mg/L)</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="6.5" data-decimal="1" data-suffix="–8.5">0</span>
+          <span class="stat-label">pH balance</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="100" data-suffix="%">0</span>
+          <span class="stat-label">ISO certified</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: bottle image -->
+    <div class="hero-bottle">
+      <img src="assets/bottle-1.5l-cut.png" alt="Aqua Pak 1.5 Litre bottle" class="hero-bottle-img" />
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"><div class="scroll-dot"></div></div>
+  </div>
+</section>
+
+<!-- SOURCE / ABOUT -->
+<section class="source" id="source">
+  <div class="section-inner">
+    <div class="source-grid">
+      <div class="source-visual reveal">
+        <div class="aquifer-diagram">
+          <div class="layer layer-surface"><span class="layer-label">Surface</span></div>
+          <div class="layer layer-soil"><span class="layer-label">Mineral-rich soil</span></div>
+          <div class="layer layer-rock"><span class="layer-label">Protective bedrock</span></div>
+          <div class="layer layer-aquifer">
+            <span class="layer-label">Deep aquifer</span>
+            <div class="droplet-stream">
+              <div class="droplet d1"></div><div class="droplet d2"></div>
+              <div class="droplet d3"></div><div class="droplet d4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="source-copy reveal">
+        <p class="kicker">Origin</p>
+        <h2>Precision and purity, built in</h2>
+        <p class="body-text">Aqua Pak is a bottled water company built on precision and purity. Our water begins its journey deep underground, filtering naturally through mineral-rich rock layers that balance calcium, magnesium, and potassium before it ever reaches our plant.</p>
+        <p class="body-text">From there, every batch undergoes advanced purification in ultra-hygienic conditions, preserving that natural mineral balance while removing impurities, batch after batch, without exception.</p>
+        <div class="badges-row">
+          <div class="badge-pill"><span>HALAL</span></div>
+          <div class="badge-pill"><span>ISO 9001:2015</span></div>
+          <div class="badge-pill"><span>ISO 22000:2018</span></div>
+          <div class="badge-pill"><span>PSQCA Licensed</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY / MISSION / VISION -->
+<section class="story" id="story">
+  <div class="section-inner">
+    <p class="kicker center">Who we are</p>
+    <h2 class="center">The purpose behind every drop</h2>
+    <p class="body-text center sub-intro">Everything we do, from the machinery on our floor to the water in your hand, is built around one idea: consistency you can trust.</p>
+
+    <div class="story-grid">
+      <div class="story-card reveal">
+        <div class="story-icon">📖</div>
+        <h3>Our Story</h3>
+        <p>Aqua Pak began with a commitment to doing things right, not just producing water, but producing it consistently, safely, and to a standard we're proud of. Our facility runs on a modern RO Water Treatment System, supported by full production, quality control, and utility systems designed for uninterrupted, reliable operations. Every batch goes through the same rigorous process, because we believe consistency is what earns trust, one bottle at a time.</p>
+      </div>
+      <div class="story-card reveal">
+        <div class="story-icon">🎯</div>
+        <h3>Our Mission</h3>
+        <p>To deliver water of uncompromising purity and consistency, produced through a process that respects both nature and science. Our purification removes impurities while carefully preserving the natural calcium, magnesium, and potassium balance that gives our water its taste, because our goal isn't just to produce water, it's to produce water people can trust, batch after batch.</p>
+      </div>
+      <div class="story-card reveal">
+        <div class="story-icon">🧭</div>
+        <h3>Our Vision</h3>
+        <p>To become a trusted, recognized leader in the bottled water industry, known not for volume, but for the consistency and quality behind every bottle. As we grow, we intend to expand our capacity and reach while never allowing scale to dilute the standards that define us, so every market we enter experiences the same quality we deliver today.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPOSITION -->
+<section class="composition" id="composition">
+  <div class="section-inner">
+    <p class="kicker center">Composition</p>
+    <h2 class="center">Perfectly balanced, every bottle</h2>
+    <p class="body-text center sub-intro">Every batch is tested to ensure mineral content stays within the ranges below, the signature of water that's naturally balanced, not artificially adjusted.</p>
+    <div class="mineral-grid" id="mineralGrid"></div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="section-inner">
+    <p class="kicker center">The range</p>
+    <h2 class="center">One water. Four sizes.</h2>
+    <p class="body-text center sub-intro">From a quick sip on the go to a full household refill, the same purity, in every format.</p>
+
+    <div class="catalogue-grid" id="catalogueGrid">
+
+      <div class="catalogue-card" data-tilt>
+        <span class="catalogue-badge">300ml</span>
+        <div class="catalogue-image">
+          <div class="catalogue-platform"></div>
+          <img src="assets/bottle-300ml-cut.png" alt="Aqua Pak 300ml bottle" />
+        </div>
+        <div class="catalogue-info">
+          <h3>300ml</h3>
+          <p>The pocket-sized sip. Perfect for kids, short trips, and quick refreshment.</p>
+          <button class="btn btn-outline btn-full btn-subscribe" data-size="300ml bottles">
+            <span>Subscribe</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="catalogue-card" data-tilt>
+        <span class="catalogue-badge">500ml</span>
+        <div class="catalogue-image">
+          <div class="catalogue-platform"></div>
+          <img src="assets/bottle-500ml-cut.png" alt="Aqua Pak 500ml bottle" />
+        </div>
+        <div class="catalogue-info">
+          <h3>500ml</h3>
+          <p>The on-the-go companion. Slips into any bag, fits any cup holder.</p>
+          <button class="btn btn-outline btn-full btn-subscribe" data-size="500ml bottles">
+            <span>Subscribe</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="catalogue-card featured" data-tilt>
+        <span class="catalogue-badge">1.5 Litre</span>
+        <span class="featured-tag">Most ordered</span>
+        <div class="catalogue-image">
+          <div class="catalogue-platform"></div>
+          <img src="assets/bottle-1.5l-cut.png" alt="Aqua Pak 1.5 Litre bottle" />
+        </div>
+        <div class="catalogue-info">
+          <h3>1.5 Litre</h3>
+          <p>The household standard. Built for offices, kitchens, and daily hydration.</p>
+          <button class="btn btn-primary btn-full btn-subscribe" data-size="1.5 Litre bottles">
+            <span>Subscribe</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="catalogue-card" data-tilt>
+        <span class="catalogue-badge">19 Litre</span>
+        <div class="catalogue-image">
+          <div class="catalogue-platform"></div>
+          <img src="assets/bottle-19l-cut.png" alt="Aqua Pak 19 Litre bottle" />
+        </div>
+        <div class="catalogue-info">
+          <h3>19 Litre</h3>
+          <p>Free home delivery, refilled on schedule. Built for the whole household or office.</p>
+          <button class="btn btn-outline btn-full btn-subscribe" data-size="19 Litre bottles">
+            <span>Subscribe</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PLANT -->
+<section class="plant" id="plant">
+  <div class="section-inner">
+    <div class="plant-grid">
+      <div class="plant-visual reveal">
+        <img src="assets/plant-web.jpg" alt="Aqua Pak RO purification plant" />
+      </div>
+      <div class="plant-copy reveal">
+        <p class="kicker">Inside the plant</p>
+        <h2>Engineered for consistency, batch after batch</h2>
+        <p class="body-text">We run our facility on the latest generation of Reverse Osmosis water treatment technology, precision-calibrated to strip impurities while protecting the natural mineral balance that defines Aqua Pak. Every stage is monitored, measured, and repeated the same way, every time.</p>
+        <div class="plant-features">
+          <div class="plant-feature">
+            <div class="plant-feature-num">01</div>
+            <div>
+              <h4>Multi-stage RO treatment</h4>
+              <p>Ample filling capacity paired with a modern RO system built for high-volume, uninterrupted output.</p>
+            </div>
+          </div>
+          <div class="plant-feature">
+            <div class="plant-feature-num">02</div>
+            <div>
+              <h4>Automated fill &amp; seal lines</h4>
+              <p>Sensor-driven filling and tamper-proof capping minimize human contact from source to seal.</p>
+            </div>
+          </div>
+          <div class="plant-feature">
+            <div class="plant-feature-num">03</div>
+            <div>
+              <h4>Full QC &amp; utility support</h4>
+              <p>Dedicated quality control and utility systems back every batch for consistent, reliable operations.</p>
+            </div>
+          </div>
+          <div class="plant-feature">
+            <div class="plant-feature-num">04</div>
+            <div>
+              <h4>Ultra-hygienic environment</h4>
+              <p>Cleanroom-grade conditions across the floor keep every bottle to the same strict standard.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLUEPRINT / BOTTLE INSPECTOR -->
+<section class="sketch-section" id="sketch">
+  <div class="section-inner sketch-inner">
+    <div class="sketch-copy reveal">
+      <p class="kicker">Blueprint</p>
+      <h2>Engineered to perfection</h2>
+      <p class="body-text">Every dimension is precision-designed, from the ribbed grip base to the tapered neck and tamper-proof cap. Pick a size below to inspect it up close, or drag the 3D wireframe to see how it all comes together.</p>
+
+      <div class="sketch-size-tabs" id="sketchSizeTabs">
+        <button class="sketch-size-tab active" data-size="300ml">300ml</button>
+        <button class="sketch-size-tab" data-size="500ml">500ml</button>
+        <button class="sketch-size-tab" data-size="1.5l">1.5 Litre</button>
+        <button class="sketch-size-tab" data-size="19l">19 Litre</button>
+      </div>
+
+      <div class="sketch-specs" id="sketchSpecs">
+        <div class="spec-row"><span class="spec-label">Cap diameter</span><span class="spec-val" data-spec="cap">27 mm</span></div>
+        <div class="spec-row"><span class="spec-label">Body diameter</span><span class="spec-val" data-spec="body">47 mm</span></div>
+        <div class="spec-row"><span class="spec-label">Height</span><span class="spec-val" data-spec="height">~140 mm</span></div>
+        <div class="spec-row"><span class="spec-label">Material</span><span class="spec-val" data-spec="material">Recyclable PET</span></div>
+        <div class="spec-row"><span class="spec-label">Cap</span><span class="spec-val" data-spec="capType">HDPE, tamper-proof</span></div>
+      </div>
+      <p class="sketch-hint">Tip: switch to Photo view for a close-up look at the actual bottle.</p>
+    </div>
+
+    <div class="sketch-canvas-wrap reveal">
+      <div class="sketch-view-toggle">
+        <button class="sketch-view-btn active" data-view="photo">Photo</button>
+        <button class="sketch-view-btn" data-view="wireframe">Wireframe</button>
+      </div>
+
+      <canvas id="sketchCanvas"></canvas>
+
+      <div class="sketch-photo-stage active" id="sketchPhotoStage">
+        <div class="sketch-photo-platform"></div>
+        <img src="assets/bottle-300ml-cut.png" alt="Aqua Pak bottle close-up" id="sketchPhotoImg" data-tilt />
+        <span class="sketch-photo-hint">Move your cursor to inspect</span>
+      </div>
+
+      <div class="sketch-label-overlay">
+        <span class="ann ann-cap">Tamper-proof cap</span>
+        <span class="ann ann-neck">Precision neck</span>
+        <span class="ann ann-body">Label zone</span>
+        <span class="ann ann-base">Ribbed base</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUSTAINABILITY -->
+<section class="sustainability" id="sustainability">
+  <div class="section-inner">
+    <div class="sustain-grid">
+      <div class="sustain-copy reveal">
+        <p class="kicker">Beyond the bottle</p>
+        <h2>Crush it. Recycle it. Repeat.</h2>
+        <p class="body-text">A clean source deserves a clean cycle. Every Aqua Pak bottle is made from recyclable PET, so crush after use and keep Pakistan clean.</p>
+        <ul class="sustain-list">
+          <li>
+            <div class="sustain-icon">♻️</div>
+            <div><h4>Recyclable PET</h4><p>Every bottle is built to be reclaimed, not landfilled.</p></div>
+          </li>
+          <li>
+            <div class="sustain-icon">👊</div>
+            <div><h4>Crush after use</h4><p>Reduces volume in transit and makes sorting easier.</p></div>
+          </li>
+          <li>
+            <div class="sustain-icon">🇵🇰</div>
+            <div><h4>Keep Pakistan clean</h4><p>A small habit from every drinker, multiplied by millions.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="sustain-visual reveal">
+        <div class="cycle-ring">
+          <div class="cycle-bottle"><img src="assets/bottle-500ml-cut.png" alt="" /></div>
+          <span class="cycle-step s1">Fill</span>
+          <span class="cycle-step s2">Drink</span>
+          <span class="cycle-step s3">Crush</span>
+          <span class="cycle-step s4">Recycle</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-copy reveal">
+        <p class="kicker">Get in touch</p>
+        <h2>Ready to stock Aqua Pak?</h2>
+        <p class="body-text">Whether you're an event organiser, a retailer, or just thirsty, reach out and our team in Lahore will get back to you.</p>
+        <div class="contact-details">
+          <div class="contact-row">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+92 370 0030536</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">info@aquapakofficial.com</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Manufactured by</span>
+            <span class="contact-value">Raasid Foods Pvt Ltd, Sadar Cantt, Lahore</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <label for="cname">Name</label>
+          <input type="text" id="cname" name="name" required placeholder="Your name" />
+        </div>
+        <div class="form-row">
+          <label for="cemail">Email</label>
+          <input type="email" id="cemail" name="email" required placeholder="you@example.com" />
+        </div>
+        <div class="form-row">
+          <label for="csize">Interested in</label>
+          <select id="csize" name="size">
+            <option>300ml bottles</option>
+            <option>500ml bottles</option>
+            <option>1.5 Litre bottles</option>
+            <option>19 Litre bottles</option>
+            <option>Bulk / wholesale order</option>
+            <option>Just saying hi</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="cmsg">Message</label>
+          <textarea id="cmsg" name="message" rows="4" placeholder="Tell us what you need..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span>Send message</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-success" id="formSuccess">Thanks, we'll be in touch shortly.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo-icon.png" alt="Aqua Pak" class="logo-img footer-logo-img" />
+      <span class="logo-text">Aqua Pak</span>
+    </div>
+    <p class="footer-tag">Hydrate the healthy way.</p>
+    <div class="footer-links">
+      <a href="#source">Source</a>
+      <a href="#composition">Composition</a>
+      <a href="#products">Products</a>
+      <a href="#plant">Our Plant</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 Aqua Pak / Raasid Foods Pvt Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
